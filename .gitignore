@@ -1,0 +1,15 @@
+.venv/
+.env
+*.py[cod]
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+.DS_Store
+*.tsbuildinfo
+*.sqlite*
+*.log
+.local/
+
+web/next-env.d.ts
+.ruff_cache/
