@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 344" width="1280" height="344" role="img" aria-labelledby="title">
+  <title id="title">CountCheck · 10 → 11 → 12 / 12</title>
+  <defs>
+    <linearGradient id="night" x1="0" x2="1" y1="0.7" y2="0.3">
+      <stop stop-color="#07152e"/><stop offset=".46" stop-color="#0c2152"/><stop offset="1" stop-color="#10369a"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".74" cy=".5" r=".5" gradientTransform="translate(0 -.35) scale(1 1.7)">
+      <stop stop-color="#347cff"/><stop offset=".56" stop-color="#1555ed" stop-opacity=".6"/><stop offset="1" stop-color="#143699" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grid-fade">
+      <stop stop-color="white" stop-opacity=".08"/><stop offset=".4" stop-color="white" stop-opacity=".02"/><stop offset=".69" stop-color="white" stop-opacity=".42"/><stop offset="1" stop-color="white" stop-opacity=".2"/>
+    </linearGradient>
+    <mask id="fade"><rect width="1280" height="344" fill="url(#grid-fade)"/></mask>
+    <pattern id="grid" width="84" height="35" x="5" y="1" patternUnits="userSpaceOnUse">
+      <path d="M0 0 84 35M0 35 84 0" fill="none" stroke="#b1d1ff" stroke-width=".7"/>
+      <circle cx="42" cy="17.5" r="1.5" fill="#dbedff"/>
+    </pattern>
+    <linearGradient id="top" x2=".9" y2="1">
+      <stop stop-color="#fff1c3"/><stop offset=".58" stop-color="#edb670"/><stop offset="1" stop-color="#fabf7b"/>
+    </linearGradient>
+    <linearGradient id="front" x2=".16" y2="1">
+      <stop stop-color="#e8a757"/><stop offset="1" stop-color="#bd6a34"/>
+    </linearGradient>
+    <linearGradient id="side" x2=".75" y2=".65">
+      <stop stop-color="#743827"/><stop offset="1" stop-color="#ae5725"/>
+    </linearGradient>
+    <linearGradient id="ray" x2="0" y2="1">
+      <stop stop-color="#6bfff7" stop-opacity="0"/><stop offset="1" stop-color="#6bfff7" stop-opacity=".34"/>
+    </linearGradient>
+    <g id="carton" stroke-linejoin="round">
+      <path fill="#040d32" opacity=".48" d="m-70 48 73-30 79 33-73 32z"/>
+      <path fill="url(#front)" d="M-68 28 0 56v46l-68-28z"/>
+      <path fill="url(#side)" d="M0 56 68 28v46L0 102z"/>
+      <path fill="url(#top)" stroke="#ffe3a9" stroke-width="1" d="M0 0 68 28 0 56-68 28z"/>
+      <path fill="#ffe4a6" opacity=".82" d="m-43 18 17-7 68 28-17 7z"/>
+      <path fill="#ebaa60" opacity=".72" d="m25 46 17-7v14l-17 7z"/>
+      <path d="m-34 14 68 28v13" fill="none" stroke="#874620" opacity=".72" stroke-width="1.3"/>
+      <path d="m-67 29 67 28v44" stroke="#ffe3ad" opacity=".5" fill="none"/>
+      <g transform="matrix(1 .412 0 1 -57 41)">
+        <rect width="26" height="20" rx="1.4" fill="#fff9ed"/>
+        <path d="M3 4h14m-14 3h9m-9 3h19" stroke="#5e422f" stroke-width="1.4"/>
+        <path d="M3 15h19" stroke="#412d24" stroke-width="5" stroke-dasharray="1 1 2 1 1 2 .8 1"/>
+      </g>
+      <path d="M50 74v-9l-3 5m3-5 3 2m6 3v-9l-3 5m3-5 3 2M46 79l17-7" fill="none" stroke="#592f21" stroke-width="2" opacity=".85"/>
+    </g>
+    <path id="mark" d="M8 14 20 7l12 7-12 7zM8 14v13l12 7 3-1.8M20 21v13M32 14v5m-7 7 3 3 6-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="slot" d="M-64 73 0 47 64 73 0 99z" fill="#11296c" fill-opacity=".6" stroke="#c1dfff" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <style>
+      .ten,.eleven,.scan {opacity:0}
+      @media (prefers-reduced-motion: no-preference) {
+        .ten {animation:ten 8s infinite}
+        .eleven {animation:eleven 8s infinite}
+        .twelve {animation:twelve 8s infinite}
+        .add-one {animation:one 8s infinite}
+        .add-two {animation:two 8s infinite}
+        .scan {animation:scan 8s infinite linear}
+        @keyframes ten {0%,27%,99%,100% {opacity:1} 28%,98% {opacity:0}}
+        @keyframes eleven {0%,27%,56%,100% {opacity:0} 28%,55% {opacity:1}}
+        @keyframes twelve {0%,55%,99%,100% {opacity:0} 56%,96% {opacity:1}}
+        @keyframes one {0%,21%,100% {opacity:0;transform:translateY(-25px)} 28%,96% {opacity:1;transform:translateY(0)}}
+        @keyframes two {0%,49%,100% {opacity:0;transform:translateY(-25px)} 56%,96% {opacity:1;transform:translateY(0)}}
+        @keyframes scan {
+          0%,28%,56%,100% {opacity:0;transform:translateY(0)}
+          3%,31%,59% {opacity:1}
+          17%,45%,73% {opacity:1}
+          20%,48%,76%,99% {opacity:0;transform:translateY(270px)}
+        }
+      }
+    </style>
+  </defs>
+  <rect width="1280" height="344" rx="24" fill="url(#night)"/>
+  <rect width="1280" height="344" rx="24" fill="url(#light)"/>
+  <rect width="1280" height="344" rx="24" fill="url(#grid)" mask="url(#fade)"/>
+  <g fill="none" stroke="#d3edff" stroke-width="2" stroke-linecap="round" opacity=".78">
+    <path d="M659 68V42h26m506 0h26v26M659 276v26h26m506 0h26v-26"/>
+  </g>
+  <!-- Four columns, three rows. Draw the back row first. -->
+  <g transform="translate(896 31)">
+    <use xlink:href="#carton"/>
+    <use xlink:href="#carton" x="84" y="35"/>
+    <use xlink:href="#carton" x="168" y="70"/>
+    <use xlink:href="#carton" x="252" y="105"/>
+    <use xlink:href="#carton" x="-84" y="35"/>
+    <use xlink:href="#carton" y="70"/>
+    <use xlink:href="#carton" x="84" y="105"/>
+    <use xlink:href="#carton" x="168" y="140"/>
+    <use xlink:href="#carton" x="-168" y="70"/>
+    <use xlink:href="#carton" x="-84" y="105"/>
+    <use xlink:href="#slot" y="140"/>
+    <use xlink:href="#slot" x="84" y="175"/>
+    <g class="add-one"><use xlink:href="#carton" y="140"/></g>
+    <g class="add-two"><use xlink:href="#carton" x="84" y="175"/></g>
+  </g>
+  <g class="scan">
+    <rect x="654" y="3" width="568" height="34" fill="url(#ray)"/>
+    <path d="M654 37h568" stroke="#89fff2" stroke-width="3"/>
+    <path d="M651 37h12m550 0h12" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- Match the application icon and keep the final count visible without animation. -->
+  <g transform="translate(74 98) scale(2.15)">
+    <rect width="40" height="40" rx="11" fill="#2159ed" stroke="#78afff" stroke-width=".6"/>
+    <use xlink:href="#mark"/>
+  </g>
+  <text x="181" y="169" textLength="422" lengthAdjust="spacingAndGlyphs" font-family="Arial, Helvetica, sans-serif" font-size="77" letter-spacing="-3.6" font-weight="700" fill="white">CountCheck</text>
+  <g transform="translate(77 229)" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="32">
+    <path d="M0 0H354" stroke="#334f80" stroke-dasharray="25 5" stroke-width="13"/>
+    <path d="M0 0H295" stroke="#729dff" stroke-dasharray="25 5" stroke-width="13"/>
+    <path class="add-one" d="M300 0h25" stroke="#729dff" stroke-width="13"/>
+    <path class="twelve" d="M0 0H355" stroke="#63f2cc" stroke-dasharray="25 5" stroke-width="13"/>
+    <g fill="white">
+      <text class="ten" x="386" y="11">10</text>
+      <text class="eleven" x="386" y="11">11</text>
+      <text class="twelve" x="386" y="11">12</text>
+      <text x="431" y="11" fill="#abc6ff">/ 12</text>
+    </g>
+    <path class="twelve" d="m506 0 8 8 16-18" stroke="#63f2cc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="34" viewBox="0 0 80 34">
+  <rect x=".5" y=".5" width="79" height="33" rx="8" fill="#102248" stroke="#455b83"/>
+  <path d="M21 10v14m-4 0h8M13 13h16m-13 0-3 6q3 4 6 0zm10 0-3 6q3 4 6 0z" fill="none" stroke="#ffca87" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="22" fill="white" font-family="Arial, sans-serif" font-weight="bold" font-size="14">MIT</text>
+</svg>

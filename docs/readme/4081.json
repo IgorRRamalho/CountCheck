@@ -1,0 +1,8 @@
+{
+  "id": "4081",
+  "supplier": "Distribuidora Horizonte",
+  "items": [
+    { "sku": "CX-KRAFT-M", "quantity": 8 },
+    { "sku": "CX-KRAFT-G", "quantity": 4 }
+  ]
+}
