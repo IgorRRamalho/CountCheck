@@ -1,0 +1,6 @@
+*
+!__init__.py
+!detector.py
+!main.py
+!requirements.txt
+!models/cartons.onnx

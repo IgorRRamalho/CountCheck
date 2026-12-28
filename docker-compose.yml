@@ -1,0 +1,23 @@
+services:
+  api:
+    build: ./api
+    environment:
+      WEBHOOK_URL: ${WEBHOOK_URL:-}
+      RTSP_URL: ${RTSP_URL:-}
+      CONFIDENCE: ${CONFIDENCE:-0.55}
+    volumes:
+      - receiving:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  web:
+    build: ./web
+    ports:
+      - "127.0.0.1:${PORT:-3081}:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  receiving:
